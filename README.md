@@ -526,4 +526,5 @@ The controller was assembled, checked for shorts and continuity, then tested usi
 
 ---
 
-Built by **Amir Zuabi**.
+Built with ❤ by **AmZu**.
+
