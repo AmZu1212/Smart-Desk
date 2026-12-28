@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="910" viewBox="0 0 1200 910">
+<rect x="0" y="0" width="1200" height="910" rx="0" fill="#f7faf8" stroke="none" stroke-width="1"/>
+<text x="48" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#18342c">Wiring overview</text>
+<text x="48" y="87" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#52665e">Controller-side signals and low-voltage power • motor contact wiring is desk-specific</text>
+<rect x="48" y="120" width="1104" height="248" rx="16" fill="#ffffff" stroke="#c9d8d0" stroke-width="1"/>
+<text x="72" y="155" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#18342c">01  Power distribution</text>
+<rect x="72" y="180" width="258" height="72" rx="9" fill="#f7faf8" stroke="#c24646" stroke-width="1.8"/>
+<text x="87" y="207" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#c24646">Regulated 5 V supply</text>
+<text x="87" y="228" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">USB-C / verified 5 V path</text>
+<rect x="473" y="180" width="260" height="72" rx="9" fill="#f7faf8" stroke="#c24646" stroke-width="1.8"/>
+<text x="488" y="207" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#c24646">ESP32 DevKit</text>
+<text x="488" y="228" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">VIN / onboard 3.3 V regulator</text>
+<rect x="873" y="180" width="255" height="72" rx="9" fill="#f7faf8" stroke="#c24646" stroke-width="1.8"/>
+<text x="888" y="207" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#c24646">5 V peripherals</text>
+<text x="888" y="228" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">Relay VCC + sonar VCC</text>
+<line x1="330" y1="215" x2="473" y2="215" stroke="#c24646" stroke-width="3" stroke-linecap="round"/>
+<line x1="733" y1="215" x2="873" y2="215" stroke="#c24646" stroke-width="3" stroke-linecap="round"/>
+<text x="401" y="204" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#c24646">5 V</text>
+<text x="803" y="204" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#c24646">VIN</text>
+<line x1="201" y1="252" x2="201" y2="295" stroke="#586b73" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="603" y1="252" x2="603" y2="295" stroke="#586b73" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1000" y1="252" x2="1000" y2="295" stroke="#586b73" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="201" y1="295" x2="1000" y2="295" stroke="#586b73" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="603" cy="295" r="4" fill="#586b73" stroke="none" stroke-width="1"/>
+<text x="603" y="324" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#586b73">Common GND: power, relay module, sensor and button network</text>
+<text x="603" y="348" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#52665e">Do not feed separate 5 V sources into USB and VIN simultaneously without verified power isolation.</text>
+<rect x="48" y="389" width="540" height="460" rx="16" fill="#ffffff" stroke="#c9d8d0" stroke-width="1"/>
+<text x="72" y="425" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#18342c">02  Ultrasonic ECHO level shift</text>
+<rect x="77" y="452" width="231" height="62" rx="9" fill="#f7faf8" stroke="#187ba0" stroke-width="1.8"/>
+<text x="92" y="479" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#187ba0">HC-SR04 ECHO</text>
+<text x="92" y="500" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">5 V pulse</text>
+<path d="M192 514 V535 H325 V558" stroke="#187ba0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="301" y="558" width="48" height="35" rx="4" fill="#fff6df" stroke="#b56b12" stroke-width="1"/>
+<text x="325" y="581" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#87580c">1 kΩ</text>
+<line x1="325" y1="593" x2="325" y2="625" stroke="#187ba0" stroke-width="3" stroke-linecap="round"/>
+<line x1="325" y1="625" x2="401" y2="625" stroke="#187ba0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="325" cy="625" r="5" fill="#187ba0" stroke="none" stroke-width="1"/>
+<rect x="401" y="601" width="158" height="52" rx="8" fill="#edf7fa" stroke="#187ba0" stroke-width="1"/>
+<text x="480" y="623" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#187ba0">GPIO26</text>
+<text x="480" y="640" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#52665e">≈ 3.33 V</text>
+<line x1="325" y1="625" x2="325" y2="657" stroke="#187ba0" stroke-width="3" stroke-linecap="round"/>
+<rect x="301" y="657" width="48" height="35" rx="4" fill="#fff6df" stroke="#b56b12" stroke-width="1"/>
+<text x="325" y="680" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#87580c">2 kΩ</text>
+<line x1="325" y1="692" x2="325" y2="720" stroke="#586b73" stroke-width="3" stroke-linecap="round"/>
+<line x1="304.0" y1="720" x2="346.0" y2="720" stroke="#586b73" stroke-width="2" stroke-linecap="round"/>
+<line x1="311.0" y1="726" x2="339.0" y2="726" stroke="#586b73" stroke-width="2" stroke-linecap="round"/>
+<line x1="318.0" y1="732" x2="332.0" y2="732" stroke="#586b73" stroke-width="2" stroke-linecap="round"/>
+<text x="325" y="759" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#586b73">Common GND</text>
+<text x="72" y="800" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">TRIG: GPIO27 directly to sensor TRIG (3.3 V logic).</text>
+<text x="72" y="823" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">Divider ratio is 2/3; verify actual supply and logic levels.</text>
+<rect x="608" y="389" width="544" height="460" rx="16" fill="#ffffff" stroke="#c9d8d0" stroke-width="1"/>
+<text x="632" y="425" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#18342c">03  Control signals</text>
+<rect x="632" y="452" width="496" height="84" rx="9" fill="#f7faf8" stroke="#21805e" stroke-width="1.4"/>
+<rect x="632" y="452" width="6" height="84" rx="3" fill="#21805e" stroke="none" stroke-width="1"/>
+<text x="650" y="483" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#21805e">GPIO18 / 19 / 21 / 22</text>
+<text x="650" y="510" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">SET / UP / DOWN / mode switch → GND</text>
+<rect x="632" y="555" width="496" height="84" rx="9" fill="#f7faf8" stroke="#b56b12" stroke-width="1.4"/>
+<rect x="632" y="555" width="6" height="84" rx="3" fill="#b56b12" stroke="none" stroke-width="1"/>
+<text x="650" y="586" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#b56b12">GPIO32 / GPIO33</text>
+<text x="650" y="613" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">IN1 / IN2 · active LOW · JD-VCC jumper fitted</text>
+<rect x="632" y="658" width="496" height="84" rx="9" fill="#f7faf8" stroke="#8056b8" stroke-width="1.4"/>
+<rect x="632" y="658" width="6" height="84" rx="3" fill="#8056b8" stroke="none" stroke-width="1"/>
+<text x="650" y="689" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#8056b8">GPIO17 (+) / GPIO16 (−)</text>
+<text x="650" y="716" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">Active 3.3 V buzzer · GPIO16 held LOW</text>
+<text x="632" y="782" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">Use verified 3.3 V-compatible relay inputs and a</text>
+<text x="632" y="803" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#52665e">GPIO-safe low-current buzzer, or add suitable drivers.</text>
+<text x="48" y="887" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#52665e">Motor supply and existing desk limit/collision protection remain outside this low-voltage controller diagram.</text>
+</svg>

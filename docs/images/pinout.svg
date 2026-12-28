@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="955" viewBox="0 0 1200 955">
+<rect x="0" y="0" width="1200" height="955" rx="0" fill="#f7faf8" stroke="none" stroke-width="1"/>
+<text x="48" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#18342c">ESP32 pinout</text>
+<text x="48" y="87" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#52665e">30-pin ESP32-WROOM DevKit • component-side view • USB-C at bottom</text>
+<rect x="455" y="116" width="290" height="760" rx="16" fill="#26342f" stroke="#4b5d54" stroke-width="2"/>
+<rect x="500" y="132" width="200" height="86" rx="8" fill="#364a40" stroke="none" stroke-width="1"/>
+<path d="M518 145 H681 V152 H518" stroke="#78968a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M518 162 H681 V169 H518" stroke="#78968a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M518 179 H681 V186 H518" stroke="#78968a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M518 196 H681 V203 H518" stroke="#78968a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="525" y="235" width="150" height="190" rx="9" fill="#aebbb7" stroke="#d5ded9" stroke-width="2"/>
+<text x="600" y="316" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#32473f">ESP32</text>
+<text x="600" y="342" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#40564d">WROOM-32</text>
+<rect x="555" y="460" width="90" height="105" rx="5" fill="#192722" stroke="#53655b" stroke-width="1"/>
+<text x="600" y="508" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#afc5b9">USB-UART</text>
+<rect x="557" y="824" width="86" height="64" rx="8" fill="#b6c4c0" stroke="#dce5e0" stroke-width="1"/>
+<text x="600" y="861" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#32473f">USB-C</text>
+<circle cx="455" cy="151" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="157" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#aabbb1">EN</text>
+<circle cx="455" cy="197" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="203" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#aabbb1">VP</text>
+<circle cx="455" cy="243" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="249" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#aabbb1">VN</text>
+<circle cx="455" cy="289" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="295" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#aabbb1">D34</text>
+<circle cx="455" cy="335" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="341" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#aabbb1">D35</text>
+<circle cx="455" cy="381" r="9" fill="#b56b12" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="387" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">D32</text>
+<line x1="435" y1="381" x2="404" y2="381" stroke="#b56b12" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="48" y="365" width="356" height="32" rx="7" fill="#ffffff" stroke="#b56b12" stroke-width="1.2"/>
+<rect x="48" y="365" width="6" height="32" rx="3" fill="#b56b12" stroke="none" stroke-width="1"/>
+<text x="64" y="387" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#b56b12">Relay IN1 · UP</text>
+<circle cx="455" cy="427" r="9" fill="#b56b12" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="433" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">D33</text>
+<line x1="435" y1="427" x2="404" y2="427" stroke="#b56b12" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="48" y="411" width="356" height="32" rx="7" fill="#ffffff" stroke="#b56b12" stroke-width="1.2"/>
+<rect x="48" y="411" width="6" height="32" rx="3" fill="#b56b12" stroke="none" stroke-width="1"/>
+<text x="64" y="433" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#b56b12">Relay IN2 · DOWN</text>
+<circle cx="455" cy="473" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="479" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#aabbb1">D25</text>
+<circle cx="455" cy="519" r="9" fill="#187ba0" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="525" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">D26</text>
+<line x1="435" y1="519" x2="404" y2="519" stroke="#187ba0" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="48" y="503" width="356" height="32" rx="7" fill="#ffffff" stroke="#187ba0" stroke-width="1.2"/>
+<rect x="48" y="503" width="6" height="32" rx="3" fill="#187ba0" stroke="none" stroke-width="1"/>
+<text x="64" y="525" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#187ba0">Sonar ECHO · divider</text>
+<circle cx="455" cy="565" r="9" fill="#187ba0" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="571" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">D27</text>
+<line x1="435" y1="565" x2="404" y2="565" stroke="#187ba0" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="48" y="549" width="356" height="32" rx="7" fill="#ffffff" stroke="#187ba0" stroke-width="1.2"/>
+<rect x="48" y="549" width="6" height="32" rx="3" fill="#187ba0" stroke="none" stroke-width="1"/>
+<text x="64" y="571" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#187ba0">Sonar TRIG</text>
+<circle cx="455" cy="611" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="617" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#aabbb1">D14</text>
+<circle cx="455" cy="657" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="663" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#aabbb1">D12</text>
+<circle cx="455" cy="703" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="709" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#aabbb1">D13</text>
+<circle cx="455" cy="749" r="9" fill="#586b73" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="755" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">GND</text>
+<line x1="435" y1="749" x2="404" y2="749" stroke="#586b73" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="48" y="733" width="356" height="32" rx="7" fill="#ffffff" stroke="#586b73" stroke-width="1.2"/>
+<rect x="48" y="733" width="6" height="32" rx="3" fill="#586b73" stroke="none" stroke-width="1"/>
+<text x="64" y="755" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#586b73">Relay GND</text>
+<circle cx="455" cy="795" r="9" fill="#c24646" stroke="#d7e4dc" stroke-width="1"/>
+<text x="473" y="801" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">VIN</text>
+<line x1="435" y1="795" x2="404" y2="795" stroke="#c24646" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="48" y="779" width="356" height="32" rx="7" fill="#ffffff" stroke="#c24646" stroke-width="1.2"/>
+<rect x="48" y="779" width="6" height="32" rx="3" fill="#c24646" stroke="none" stroke-width="1"/>
+<text x="64" y="801" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#c24646">Shared 5 V · relays + sonar</text>
+<circle cx="745" cy="151" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="157" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#aabbb1">D23</text>
+<circle cx="745" cy="197" r="9" fill="#21805e" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="203" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#ffffff">D22</text>
+<line x1="765" y1="197" x2="796" y2="197" stroke="#21805e" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="796" y="181" width="356" height="32" rx="7" fill="#ffffff" stroke="#21805e" stroke-width="1.2"/>
+<rect x="1146" y="181" width="6" height="32" rx="3" fill="#21805e" stroke="none" stroke-width="1"/>
+<text x="812" y="203" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#21805e">MANUAL / AUTO toggle</text>
+<circle cx="745" cy="243" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="249" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#aabbb1">TX0</text>
+<circle cx="745" cy="289" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="295" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#aabbb1">RX0</text>
+<circle cx="745" cy="335" r="9" fill="#21805e" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="341" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#ffffff">D21</text>
+<line x1="765" y1="335" x2="796" y2="335" stroke="#21805e" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="796" y="319" width="356" height="32" rx="7" fill="#ffffff" stroke="#21805e" stroke-width="1.2"/>
+<rect x="1146" y="319" width="6" height="32" rx="3" fill="#21805e" stroke="none" stroke-width="1"/>
+<text x="812" y="341" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#21805e">DOWN button</text>
+<circle cx="745" cy="381" r="9" fill="#21805e" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="387" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#ffffff">D19</text>
+<line x1="765" y1="381" x2="796" y2="381" stroke="#21805e" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="796" y="365" width="356" height="32" rx="7" fill="#ffffff" stroke="#21805e" stroke-width="1.2"/>
+<rect x="1146" y="365" width="6" height="32" rx="3" fill="#21805e" stroke="none" stroke-width="1"/>
+<text x="812" y="387" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#21805e">UP button</text>
+<circle cx="745" cy="427" r="9" fill="#21805e" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="433" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#ffffff">D18</text>
+<line x1="765" y1="427" x2="796" y2="427" stroke="#21805e" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="796" y="411" width="356" height="32" rx="7" fill="#ffffff" stroke="#21805e" stroke-width="1.2"/>
+<rect x="1146" y="411" width="6" height="32" rx="3" fill="#21805e" stroke="none" stroke-width="1"/>
+<text x="812" y="433" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#21805e">SET / RESET button</text>
+<circle cx="745" cy="473" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="479" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#aabbb1">D5</text>
+<circle cx="745" cy="519" r="9" fill="#8056b8" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="525" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#ffffff">D17</text>
+<line x1="765" y1="519" x2="796" y2="519" stroke="#8056b8" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="796" y="503" width="356" height="32" rx="7" fill="#ffffff" stroke="#8056b8" stroke-width="1.2"/>
+<rect x="1146" y="503" width="6" height="32" rx="3" fill="#8056b8" stroke="none" stroke-width="1"/>
+<text x="812" y="525" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#8056b8">Buzzer (+)</text>
+<circle cx="745" cy="565" r="9" fill="#8056b8" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="571" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#ffffff">D16</text>
+<line x1="765" y1="565" x2="796" y2="565" stroke="#8056b8" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="796" y="549" width="356" height="32" rx="7" fill="#ffffff" stroke="#8056b8" stroke-width="1.2"/>
+<rect x="1146" y="549" width="6" height="32" rx="3" fill="#8056b8" stroke="none" stroke-width="1"/>
+<text x="812" y="571" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#8056b8">Buzzer (−) · GPIO LOW</text>
+<circle cx="745" cy="611" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="617" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#aabbb1">D4</text>
+<circle cx="745" cy="657" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="663" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#aabbb1">D2</text>
+<circle cx="745" cy="703" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="709" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#aabbb1">D15</text>
+<circle cx="745" cy="749" r="9" fill="#586b73" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="755" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="#ffffff">GND</text>
+<line x1="765" y1="749" x2="796" y2="749" stroke="#586b73" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="796" y="733" width="356" height="32" rx="7" fill="#ffffff" stroke="#586b73" stroke-width="1.2"/>
+<rect x="1146" y="733" width="6" height="32" rx="3" fill="#586b73" stroke="none" stroke-width="1"/>
+<text x="812" y="755" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#586b73">Buttons + sonar GND</text>
+<circle cx="745" cy="795" r="9" fill="#a8b2ad" stroke="#d7e4dc" stroke-width="1"/>
+<text x="727" y="801" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#aabbb1">3V3</text>
+<circle cx="56" cy="918" r="7" fill="#21805e" stroke="none" stroke-width="1"/>
+<text x="71" y="924" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#52665e">Controls</text>
+<circle cx="206" cy="918" r="7" fill="#b56b12" stroke="none" stroke-width="1"/>
+<text x="221" y="924" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#52665e">Relays</text>
+<circle cx="341" cy="918" r="7" fill="#187ba0" stroke="none" stroke-width="1"/>
+<text x="356" y="924" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#52665e">Sonar</text>
+<circle cx="471" cy="918" r="7" fill="#8056b8" stroke="none" stroke-width="1"/>
+<text x="486" y="924" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#52665e">Buzzer</text>
+<circle cx="611" cy="918" r="7" fill="#c24646" stroke="none" stroke-width="1"/>
+<text x="626" y="924" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#52665e">5 V rail</text>
+<circle cx="751" cy="918" r="7" fill="#586b73" stroke="none" stroke-width="1"/>
+<text x="766" y="924" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#52665e">Ground</text>
+<circle cx="896" cy="918" r="7" fill="#a8b2ad" stroke="none" stroke-width="1"/>
+<text x="911" y="924" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#52665e">Unused</text>
+</svg>
