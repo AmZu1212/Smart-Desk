@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" viewBox="0 0 1200 710" role="img" aria-labelledby="title desc">
+<title id="title">Smart Desk v2.2 positioning architecture</title>
+<desc id="desc">Runtime is the primary height estimate. A stationary in-range stable sonar echo can correct the estimate, but never commands the motor. An invalid estimate blocks preset travel.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#27695a"/></marker>
+  <marker id="blueArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2976a0"/></marker>
+  <style>
+  text{font-family:Arial,Helvetica,sans-serif;fill:#18342c}.heading{font-size:32px;font-weight:700}.sub{font-size:17px;fill:#52665e}.label{font-size:15px;font-weight:700;letter-spacing:1px}.node{fill:#fff;stroke:#c9d8d0;stroke-width:1.5}.nt{font-size:19px;font-weight:700}.detail{font-size:15px;fill:#52665e}.flow{fill:none;stroke:#27695a;stroke-width:2.4;marker-end:url(#arrow)}.advisory{fill:none;stroke:#2976a0;stroke-width:2.4;stroke-dasharray:7 5;marker-end:url(#blueArrow)}.blue{fill:#246889}.green{fill:#27695a}
+  </style>
+</defs>
+<rect width="1200" height="710" fill="#f7faf8"/>
+<text x="48" y="55" class="heading">Height positioning · v2.2</text>
+<text x="48" y="85" class="sub">Calibrated motor runtime drives the desk; ultrasound checks the position while stationary.</text>
+<!-- Main track -->
+<rect x="45" y="114" width="690" height="525" rx="16" fill="#edf5ef" stroke="#b8d1c1"/>
+<text x="68" y="147" class="label green">PRIMARY POSITIONING</text>
+<rect x="70" y="171" width="307" height="87" rx="10" class="node"/>
+<text x="89" y="199" class="nt">Movement request</text>
+<text x="89" y="222" class="detail">SET preset or AUTO transition</text>
+<text x="89" y="242" class="detail">Preset travel uses the position estimate</text>
+<rect x="405" y="171" width="305" height="87" rx="10" class="node"/>
+<text x="424" y="199" class="nt">Preset eligibility</text>
+<text x="424" y="222" class="detail">Valid presets, speeds, position</text>
+<text x="424" y="242" class="detail">Uncertainty budget ≤ 5 cm</text>
+<path d="M377 214H402" class="flow"/>
+<rect x="405" y="287" width="305" height="89" rx="10" class="node"/>
+<text x="424" y="315" class="nt">Relay control</text>
+<text x="424" y="338" class="detail">80 ms dead time; user brake</text>
+<text x="424" y="358" class="detail">Bounded preset run (max 45 s)</text>
+<path d="M558 258V284" class="flow"/>
+<rect x="70" y="287" width="307" height="89" rx="10" class="node"/>
+<text x="89" y="315" class="nt">Directional runtime model</text>
+<text x="89" y="338" class="detail">UP 3.778 cm/s · delay 0.589 s</text>
+<text x="89" y="358" class="detail">DOWN 4.807 cm/s · delay 0.040 s</text>
+<path d="M405 334H380" class="flow"/>
+<rect x="150" y="415" width="486" height="94" rx="10" fill="#fff" stroke="#27695a" stroke-width="2"/>
+<text x="174" y="445" class="nt">Estimated height + uncertainty budget</text>
+<text x="174" y="468" class="detail">Integrate actual relay-on time, subtract startup delay</text>
+<text x="174" y="489" class="detail">Clamp to calibrated range; stop at estimated target</text>
+<path d="M223 376V412" class="flow"/>
+<path d="M558 415V379" class="flow"/>
+<rect x="150" y="546" width="486" height="68" rx="10" class="node"/>
+<text x="174" y="574" class="nt">Non-volatile storage (NVS)</text>
+<text x="174" y="597" class="detail">Presets, limits, speed model and clean position record</text>
+<path d="M393 509V543" class="flow"/>
+<!-- Advisory track -->
+<rect x="756" y="114" width="399" height="525" rx="16" fill="#edf4f8" stroke="#bbd3e2"/>
+<text x="780" y="147" class="label blue">PASSIVE ULTRASONIC CHECK</text>
+<rect x="780" y="171" width="351" height="87" rx="10" class="node"/>
+<text x="800" y="199" class="nt">HC-SR04 floor echo</text>
+<text x="800" y="222" class="detail">70 ms sample period</text>
+<text x="800" y="242" class="detail">Median, range and plausibility filter</text>
+<rect x="780" y="287" width="351" height="89" rx="10" class="node"/>
+<text x="800" y="315" class="nt">Stationary verification</text>
+<text x="800" y="338" class="detail">Fresh, stable echo within ±2 cm</text>
+<text x="800" y="358" class="detail">Consistent observations required</text>
+<path d="M956 258V284" class="advisory"/>
+<rect x="780" y="415" width="351" height="94" rx="10" fill="#fff" stroke="#2976a0" stroke-width="2"/>
+<text x="800" y="445" class="nt">Correct estimate only</text>
+<text x="800" y="468" class="detail">One correction after movement</text>
+<text x="800" y="489" class="detail">No echo or large deviation: ignore</text>
+<path d="M956 376V412" class="advisory"/>
+<path d="M780 462H639" class="advisory"/>
+<rect x="780" y="546" width="351" height="68" rx="10" class="node"/>
+<text x="800" y="574" class="nt">Explicit recovery: sync</text>
+<text x="800" y="597" class="detail">Clear floor, stationary MANUAL mode</text>
+<path d="M780 580H666V490H639" class="advisory"/>
+<text x="48" y="673" class="detail">Solid green: control/model flow</text>
+<text x="385" y="673" class="detail">Dashed blue: measurement and estimate updates</text>
+<text x="48" y="696" class="detail">Manual UP / DOWN bypasses preset eligibility; runtime is still tracked. No collision detection. Keep travel clear.</text>
+</svg>
